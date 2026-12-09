@@ -153,6 +153,51 @@ This interactively prompts for a new password (without echoing), hashes it with 
 
 ---
 
+
+### 1. Admin Dashboard
+
+The admin dashboard provides an overview of the attendance management system, including total students, teachers, attendance statistics, daily attendance trends, and recent activities.
+
+![Admin Dashboard](admin-dashboard.png)
+
+### 2. Teacher Management – Create Teacher Account
+
+Admin can create teacher accounts and provide login credentials to teachers.
+
+![Teacher Management](teacher-management.png)
+
+### 3. Teacher Dashboard
+
+The teacher dashboard allows teachers to access their dashboard and manage attendance-related activities.
+
+![Teacher Dashboard](teacher-dashboard.png)
+
+### 4. Student Registration
+
+Admin can register new students by entering their details, such as Student ID, Full Name, Department, Course, Semester, and Email Address.
+
+![Student Registration](student-registration.png)
+
+### 5. Face Verification During Student Registration
+
+During student registration, the system captures and verifies the student's face using AI-based facial recognition before storing facial data for attendance identification.
+
+![Face Verification During Registration](face-verification-registration.png)
+
+### 6. Face Verification During Attendance
+
+During live attendance, the system detects and recognizes students using AI-based facial recognition. Once a registered student is successfully identified, attendance is automatically marked in the database.
+
+![Face Verification During Attendance](face-verification-attendance.png)
+
+### 7. Attendance Reports
+
+The system provides detailed attendance reports, allowing the admin to view student attendance records, track attendance percentages, and export reports in CSV and Excel formats.
+
+![Attendance Reports](attendance-report.png)
+
+
+
 ## REST API Reference
 
 All routes except `/api/health` and `/api/auth/login` require `Authorization: Bearer <token>`.
